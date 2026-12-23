@@ -4,8 +4,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/victorrxyv)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/victor-manoel-725a91354/)
 
-![Estatísticas do GitHub de Victor](https://github-readme-stats.vercel.app/api?username=victorrxyv&show_icons=true&theme=radical&locale=pt-br)
-
 ### Desenvolvedor Full Stack | React.js | JavaScript | HTML5 | CSS3 | Node.js
 
 <div><br/>
